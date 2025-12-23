@@ -1,0 +1,15 @@
+{
+    "name": "bernardinoslv/cpf-validator",
+    "autoload": {
+        "psr-4": {
+            "BernardinoSlv\\CpfValidator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "BernardinoSlv",
+            "email": "bernardinoosilvaa@gmail.com"
+        }
+    ],
+    "require": {}
+}
