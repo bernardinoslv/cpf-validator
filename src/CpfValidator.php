@@ -9,14 +9,10 @@ class CpfValidator
     public static function isValid(string $cpf): bool 
     {
         $cpf = preg_replace("/\D/", "", $cpf);
-        if (preg_match("/(\\d)\\1{10,}/", $cpf)) {
-            return false;
-        } elseif (strlen($cpf) !== 11) {
-            return false;
-        } else if (!self::firstDigitIsValid($cpf) || !self::secondaryDigitIsValid($cpf)) {
+        if (preg_match("/(\\d)\\1{10,}/", $cpf) || strlen($cpf) !== 11) {
             return false;
         }
-        return true;
+        return (self::firstDigitIsvalid($cpf) && self::secondaryDigitIsValid($cpf));
     }
 
     protected static function firstDigitIsvalid(string $cpf): bool 
